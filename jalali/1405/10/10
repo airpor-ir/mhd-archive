@@ -193,16 +193,19 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T01:20:00",
-      "estimated": "2026-12-31T02:35:00",
-      "actual": null,
+      "estimated": null,
+      "actual": "2026-12-31T02:35:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیردارد"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد02:35"
+        "fa": "نشست02:35 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -236,6 +239,46 @@
               {
                 "en": null,
                 "fa": "تاخیردارد02:35"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T02:42:38+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-31T02:35:00",
+              null
+            ],
+            "actual": [
+              null,
+              "2026-12-31T02:35:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد02:35"
+              },
+              {
+                "en": null,
+                "fa": "نشست02:35 | دریافت بار"
               }
             ]
           }
@@ -3935,6 +3978,39 @@
       "board_registration": "EP-MOI",
       "board_aircraft": "RJ100",
       "first_seen": "2026-12-31T02:32:13+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "FPI7439": {
+      "flight_number": "FPI7439",
+      "airline": {
+        "en": "FlyPersia",
+        "fa": "فلای پرشیا"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-31T20:40:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "A320",
+      "first_seen": "2026-12-31T02:42:38+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
