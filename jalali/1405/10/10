@@ -4014,6 +4014,39 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "ATS6147": {
+      "flight_number": "ATS6147",
+      "airline": {
+        "en": "Atlas Air",
+        "fa": "اطلس ایر"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-31T20:45:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "MD83",
+      "first_seen": "2026-12-31T02:52:08+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   }
 }
