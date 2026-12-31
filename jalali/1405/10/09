@@ -2564,20 +2564,20 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیردارد"
+        "en": "Cancelled",
+        "fa": "باطل شد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد"
+        "fa": "باطل شد"
       },
       "belt": null,
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": "2026-12-31T05:12:13+03:30",
-      "gone_at": "2026-12-31T05:22:09+03:30",
+      "last_seen": null,
+      "gone_at": null,
       "history": [
         {
           "at": "2026-12-31T02:22:01+03:30",
@@ -2601,6 +2601,39 @@
                 "en": null,
                 "fa": "تاخیردارد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T06:52:12+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              },
+              {
+                "en": "Cancelled",
+                "fa": "باطل شد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد"
+              },
+              {
+                "en": null,
+                "fa": "باطل شد"
+              }
+            ],
+            "last_seen": [
+              "2026-12-31T05:12:13+03:30",
+              null
+            ],
+            "gone_at": [
+              "2026-12-31T05:22:09+03:30",
+              null
             ]
           }
         }
