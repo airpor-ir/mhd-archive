@@ -323,15 +323,18 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T07:15:00",
       "estimated": "2026-12-31T07:40:00",
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2026-12-31T07:40:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
       "remark": {
         "en": "Estimated Landing",
         "fa": "تخمین نشست"
       },
       "board_status": {
         "en": null,
-        "fa": "تخمین نشست 07:40"
+        "fa": "تخمین نشست 07:40 | نشست07:40"
       },
       "belt": null,
       "board_registration": null,
@@ -369,6 +372,32 @@
               {
                 "en": null,
                 "fa": "تخمین نشست 07:40"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T07:42:11+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T07:40:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تخمین نشست 07:40"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 07:40 | نشست07:40"
               }
             ]
           }
@@ -3334,7 +3363,7 @@
       },
       "board_status": {
         "en": null,
-        "fa": "پذیرش مسافر | در حال سوار شدن"
+        "fa": "پایان پذیرش مسافر | در حال سوار شدن"
       },
       "gate": null,
       "check_in_text": "5-6",
@@ -3395,6 +3424,21 @@
               {
                 "en": null,
                 "fa": "پذیرش مسافر | در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T07:42:11+03:30",
+          "changes": {
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پذیرش مسافر | در حال سوار شدن"
+              },
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر | در حال سوار شدن"
               }
             ]
           }
@@ -3671,24 +3715,58 @@
       "scheduled": "2026-12-31T09:00:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "29-30",
       "id_control": null,
       "board_registration": "EP-MDC",
       "board_aircraft": "MD82",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T07:42:11+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "29-30"
+            ]
+          }
+        }
+      ]
     },
     "MEH4201": {
       "flight_number": "MEH4201",
