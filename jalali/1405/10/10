@@ -8201,12 +8201,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "تخمین نشست 21:20 | نشست21:20 | دریافت بار"
+        "fa": "تخمین نشست 21:20 | نشست21:20 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -8331,6 +8331,31 @@
               {
                 "en": null,
                 "fa": "تخمین نشست 21:20 | نشست21:20 | دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T22:21:45+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تخمین نشست 21:20 | نشست21:20 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 21:20 | نشست21:20 | پایان دریافت بار"
               }
             ]
           }
@@ -8748,16 +8773,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T22:30:00",
-      "estimated": null,
+      "estimated": "2026-12-31T22:40:00",
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Estimated Landing",
+        "fa": "تخمین نشست"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تخمین نشست 22:40"
       },
       "belt": null,
       "board_registration": null,
@@ -8765,7 +8790,41 @@
       "first_seen": "2026-12-31T22:11:32+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T22:21:45+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T22:40:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Estimated Landing",
+                "fa": "تخمین نشست"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 22:40"
+              }
+            ]
+          }
+        }
+      ]
     },
     "IRC3852": {
       "flight_number": "IRC3852",
@@ -10948,8 +11007,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T22:11:32+03:30",
+      "gone_at": "2026-12-31T22:21:45+03:30",
       "history": [
         {
           "at": "2026-12-31T02:22:01+03:30",
@@ -11765,8 +11824,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T22:11:32+03:30",
+      "gone_at": "2026-12-31T22:21:45+03:30",
       "history": [
         {
           "at": "2026-12-31T08:02:10+03:30",
@@ -19723,15 +19782,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T21:50:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
+      "actual": "2026-12-31T22:12:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "آماده پرواز"
+        "fa": "پروازکرد22:12"
       },
       "gate": null,
       "check_in_text": "3-4",
@@ -19846,6 +19905,39 @@
               {
                 "en": null,
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T22:21:45+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T22:12:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد22:12"
               }
             ]
           }
@@ -20220,14 +20312,14 @@
       "scheduled": "2026-12-31T23:45:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": "22-23",
@@ -20244,6 +20336,35 @@
             "check_in_text": [
               null,
               "22-23"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T22:21:45+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
             ]
           }
         }
