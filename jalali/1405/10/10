@@ -2188,12 +2188,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش مسافر"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "board_status": {
         "en": null,
-        "fa": "پذیرش مسافر"
+        "fa": "پایان پذیرش مسافر | در حال سوار شدن"
       },
       "gate": null,
       "check_in_text": "3-4",
@@ -2238,6 +2238,31 @@
               {
                 "en": null,
                 "fa": "پذیرش مسافر"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T05:22:09+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر | در حال سوار شدن"
               }
             ]
           }
@@ -2346,14 +2371,14 @@
       "scheduled": "2026-12-31T06:50:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": "5-6",
@@ -2370,6 +2395,35 @@
             "check_in_text": [
               null,
               "5-6"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T05:22:09+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
             ]
           }
         }
