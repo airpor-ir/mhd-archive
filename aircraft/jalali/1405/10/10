@@ -1,0 +1,182 @@
+{
+  "arrivals": {
+    "ATS6100": {
+      "flight_number": "ATS6100",
+      "registration": "EP-SMA",
+      "type": null,
+      "icao24": "734da1",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRM1081": {
+      "flight_number": "IRM1081",
+      "registration": "EP-MEA",
+      "type": null,
+      "icao24": "7334a1",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "CPN024": {
+      "flight_number": "CPN024",
+      "registration": "EP-CAQ",
+      "type": null,
+      "icao24": "730c31",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "MEH4200": {
+      "flight_number": "MEH4200",
+      "registration": "EP-MRD",
+      "type": null,
+      "icao24": "733644",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "KIS7067": {
+      "flight_number": "KIS7067",
+      "registration": "EP-LCK",
+      "type": null,
+      "icao24": "73306b",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRC614": {
+      "flight_number": "IRC614",
+      "registration": "EP-ATE",
+      "type": null,
+      "icao24": "730685",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "INA6700": {
+      "flight_number": "INA6700",
+      "registration": "EP-AOA",
+      "type": null,
+      "icao24": "7305e1",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "NSN4620": {
+      "flight_number": "NSN4620",
+      "registration": "EP-NSR",
+      "type": null,
+      "icao24": "733a72",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "AXV7731": {
+      "flight_number": "AXV7731",
+      "registration": "EP-SAP",
+      "type": null,
+      "icao24": "734c30",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "MEH4201": {
+      "flight_number": "MEH4201",
+      "registration": "EP-MRD",
+      "type": null,
+      "icao24": "733644",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "INA6701": {
+      "flight_number": "INA6701",
+      "registration": "EP-AOA",
+      "type": null,
+      "icao24": "7305e1",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "CPN025": {
+      "flight_number": "CPN025",
+      "registration": "EP-CAQ",
+      "type": null,
+      "icao24": "730c31",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "ATS6101": {
+      "flight_number": "ATS6101",
+      "registration": "EP-SMA",
+      "type": null,
+      "icao24": "734da1",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "KIS7066": {
+      "flight_number": "KIS7066",
+      "registration": "EP-LCK",
+      "type": null,
+      "icao24": "73306b",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRC615": {
+      "flight_number": "IRC615",
+      "registration": "EP-ATE",
+      "type": null,
+      "icao24": "730685",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRM1080": {
+      "flight_number": "IRM1080",
+      "registration": "EP-MEA",
+      "type": null,
+      "icao24": "7334a1",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}

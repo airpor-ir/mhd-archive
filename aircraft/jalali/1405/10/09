@@ -1,0 +1,347 @@
+{
+  "arrivals": {
+    "KIS7067": {
+      "flight_number": "KIS7067",
+      "registration": "EP-LCK",
+      "type": null,
+      "icao24": "73306b",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SJT8600": {
+      "flight_number": "SJT8600",
+      "registration": "EP-JEK",
+      "type": null,
+      "icao24": "7328ab",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "INA6700": {
+      "flight_number": "INA6700",
+      "registration": "EP-AOA",
+      "type": null,
+      "icao24": "7305e1",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "NSN4630": {
+      "flight_number": "NSN4630",
+      "registration": "EP-NSD",
+      "type": null,
+      "icao24": "733a64",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IZG4040": {
+      "flight_number": "IZG4040",
+      "registration": "EP-ZAT",
+      "type": null,
+      "icao24": "736834",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "PYA2312": {
+      "flight_number": "PYA2312",
+      "registration": "EP-PUR",
+      "type": null,
+      "icao24": "7342b2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "VRH5840": {
+      "flight_number": "VRH5840",
+      "registration": "EP-VAJ",
+      "type": null,
+      "icao24": "73582a",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRA3472": {
+      "flight_number": "IRA3472",
+      "registration": "EP-CFR",
+      "type": null,
+      "icao24": "730cd2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "LMB2000": {
+      "flight_number": "LMB2000",
+      "registration": "EP-LMA",
+      "type": null,
+      "icao24": "7331a1",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "PYA2359": {
+      "flight_number": "PYA2359",
+      "registration": "EP-PUN",
+      "type": null,
+      "icao24": "7342ae",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SHI4310": {
+      "flight_number": "SHI4310",
+      "registration": "EP-FSV",
+      "type": null,
+      "icao24": "731a76",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRC610": {
+      "flight_number": "IRC610",
+      "registration": "EP-APQ",
+      "type": null,
+      "icao24": "730611",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "RAI7522": {
+      "flight_number": "RAI7522",
+      "registration": "EP-NEC",
+      "type": null,
+      "icao24": "7338a3",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRM1037": {
+      "flight_number": "IRM1037",
+      "registration": "EP-MEE",
+      "type": null,
+      "icao24": "7334a5",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "KRU2638": {
+      "flight_number": "KRU2638",
+      "registration": "EP-NFE",
+      "type": null,
+      "icao24": "7338c5",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "TBN6213": {
+      "flight_number": "TBN6213",
+      "registration": "EP-THI",
+      "type": null,
+      "icao24": "735109",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "TBZ5630": {
+      "flight_number": "TBZ5630",
+      "registration": "EP-TAF",
+      "type": null,
+      "icao24": "735026",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "MEH4201": {
+      "flight_number": "MEH4201",
+      "registration": "EP-MRD",
+      "type": null,
+      "icao24": "733644",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "QSM1253": {
+      "flight_number": "QSM1253",
+      "registration": "EP-FQU",
+      "type": null,
+      "icao24": "731a35",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "INA6701": {
+      "flight_number": "INA6701",
+      "registration": "EP-AOA",
+      "type": null,
+      "icao24": "7305e1",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "KIS7066": {
+      "flight_number": "KIS7066",
+      "registration": "EP-LCK",
+      "type": null,
+      "icao24": "73306b",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "ATS6101": {
+      "flight_number": "ATS6101",
+      "registration": "EP-SMA",
+      "type": null,
+      "icao24": "734da1",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "NSN4631": {
+      "flight_number": "NSN4631",
+      "registration": "EP-NSD",
+      "type": null,
+      "icao24": "733a64",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "PYA2358": {
+      "flight_number": "PYA2358",
+      "registration": "EP-PUO",
+      "type": null,
+      "icao24": "7342af",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRA3473": {
+      "flight_number": "IRA3473",
+      "registration": "EP-CFR",
+      "type": null,
+      "icao24": "730cd2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "LMB2001": {
+      "flight_number": "LMB2001",
+      "registration": "EP-LMA",
+      "type": null,
+      "icao24": "7331a1",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SHI4311": {
+      "flight_number": "SHI4311",
+      "registration": "EP-FSV",
+      "type": null,
+      "icao24": "731a76",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRC611": {
+      "flight_number": "IRC611",
+      "registration": "EP-APQ",
+      "type": null,
+      "icao24": "730611",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "PYA2313": {
+      "flight_number": "PYA2313",
+      "registration": "EP-PUR",
+      "type": null,
+      "icao24": "7342b2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "KRU2639": {
+      "flight_number": "KRU2639",
+      "registration": "EP-NFE",
+      "type": null,
+      "icao24": "7338c5",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "VRH5841": {
+      "flight_number": "VRH5841",
+      "registration": "EP-VAJ",
+      "type": null,
+      "icao24": "73582a",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
