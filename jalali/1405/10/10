@@ -5491,15 +5491,18 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T17:30:00",
       "estimated": "2026-12-31T17:30:00",
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2026-12-31T17:30:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
       "remark": {
         "en": "Estimated Landing",
         "fa": "تخمین نشست"
       },
       "board_status": {
         "en": null,
-        "fa": "تخمین نشست 17:30"
+        "fa": "تخمین نشست 17:30 | نشست17:30"
       },
       "belt": null,
       "board_registration": null,
@@ -5537,6 +5540,32 @@
               {
                 "en": null,
                 "fa": "تخمین نشست 17:30"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T17:41:34+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T17:30:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تخمین نشست 17:30"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 17:30 | نشست17:30"
               }
             ]
           }
