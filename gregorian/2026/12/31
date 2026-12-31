@@ -2188,12 +2188,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
         "en": null,
-        "fa": "پایان پذیرش مسافر | در حال سوار شدن"
+        "fa": "آماده پرواز"
       },
       "gate": null,
       "check_in_text": "3-4",
@@ -2263,6 +2263,31 @@
               {
                 "en": null,
                 "fa": "پایان پذیرش مسافر | در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T05:42:11+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر | در حال سوار شدن"
+              },
+              {
+                "en": null,
+                "fa": "آماده پرواز"
               }
             ]
           }
@@ -2735,14 +2760,14 @@
       "scheduled": "2026-12-31T08:45:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "در حال سوار شدن"
+        "fa": "طبق برنامه"
       },
       "gate": null,
       "check_in_text": null,
@@ -2787,6 +2812,35 @@
               {
                 "en": null,
                 "fa": "در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T05:42:11+03:30",
+          "changes": {
+            "dispatch_status": [
+              null,
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": null,
+                "fa": "طبق برنامه"
               }
             ]
           }
@@ -4730,6 +4784,39 @@
       "board_registration": null,
       "board_aircraft": "A320",
       "first_seen": "2026-12-31T05:32:14+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "IRC3853": {
+      "flight_number": "IRC3853",
+      "airline": {
+        "en": "Iran Aseman Airlines",
+        "fa": "آسمان"
+      },
+      "airport": {
+        "en": "Shiraz",
+        "fa": "شیراز"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-31T23:40:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T05:42:11+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
