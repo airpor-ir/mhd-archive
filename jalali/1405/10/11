@@ -117,7 +117,7 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
+      "board_registration": "EP-MDC",
       "board_aircraft": "A310",
       "first_seen": "2026-12-31T15:32:13+03:30",
       "last_seen": null,
@@ -156,6 +156,15 @@
             "board_registration": [
               "EP-AOA",
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T22:31:34+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MDC"
             ]
           }
         }
@@ -247,7 +256,7 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
+      "board_registration": "EP-MDC",
       "board_aircraft": "A310",
       "first_seen": "2026-12-31T16:02:10+03:30",
       "last_seen": null,
@@ -286,6 +295,15 @@
             "board_registration": [
               "EP-AOA",
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T22:31:34+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MDC"
             ]
           }
         }
@@ -439,7 +457,7 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
+      "board_registration": "EP-MDC",
       "board_aircraft": null,
       "first_seen": "2026-12-31T19:01:57+03:30",
       "last_seen": null,
@@ -460,6 +478,15 @@
             "board_registration": [
               "EP-AOA",
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T22:31:34+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MDC"
             ]
           }
         }
@@ -737,7 +764,7 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
+      "board_registration": "EP-MDC",
       "board_aircraft": null,
       "first_seen": "2026-12-31T20:21:42+03:30",
       "last_seen": null,
@@ -749,6 +776,15 @@
             "board_registration": [
               "EP-AOA",
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T22:31:34+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MDC"
             ]
           }
         }
@@ -902,12 +938,22 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
+      "board_registration": "EP-MDC",
       "board_aircraft": "733",
       "first_seen": "2026-12-31T21:11:31+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T22:31:34+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MDC"
+            ]
+          }
+        }
+      ]
     },
     "IRB901": {
       "flight_number": "IRB901",
@@ -1481,39 +1527,6 @@
       "board_registration": "EP-MDC",
       "board_aircraft": "MD82",
       "first_seen": "2026-12-31T16:31:36+03:30",
-      "last_seen": null,
-      "gone_at": null,
-      "history": []
-    },
-    "MEH4182": {
-      "flight_number": "MEH4182",
-      "airline": {
-        "en": "Mehr Airways",
-        "fa": "مهر ایر"
-      },
-      "airport": {
-        "en": "Najaf",
-        "fa": "نجف"
-      },
-      "flight_type": "international",
-      "scheduled": "2027-01-01T10:45:00",
-      "estimated": null,
-      "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
-      },
-      "remark": null,
-      "board_status": {
-        "en": null,
-        "fa": "طبق برنامه"
-      },
-      "gate": null,
-      "check_in_text": null,
-      "id_control": null,
-      "board_registration": null,
-      "board_aircraft": null,
-      "first_seen": "2026-12-31T19:01:57+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
@@ -2211,6 +2224,49 @@
       "gone_at": null,
       "history": []
     },
+    "MEH4182": {
+      "flight_number": "MEH4182",
+      "airline": {
+        "en": "Mehr Airways",
+        "fa": "مهر ایر"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "flight_type": "international",
+      "scheduled": "2027-01-01T15:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T19:01:57+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": [
+        {
+          "at": "2026-12-31T22:31:34+03:30",
+          "changes": {
+            "scheduled": [
+              "2027-01-01T10:45:00",
+              "2027-01-01T15:30:00"
+            ]
+          }
+        }
+      ]
+    },
     "IRM1076": {
       "flight_number": "IRM1076",
       "airline": {
@@ -2339,6 +2395,39 @@
       "board_registration": null,
       "board_aircraft": "733",
       "first_seen": "2026-12-31T22:11:32+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "IRB961": {
+      "flight_number": "IRB961",
+      "airline": {
+        "en": "Iran Airtour",
+        "fa": "ایران ایرتور"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T16:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": "EP-MDC",
+      "board_aircraft": "MD82",
+      "first_seen": "2026-12-31T22:31:34+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []

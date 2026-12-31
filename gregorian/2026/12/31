@@ -1851,7 +1851,7 @@
         "fa": "تخمین نشست 12:35 | نشست12:33 | پایان دریافت بار"
       },
       "belt": null,
-      "board_registration": null,
+      "board_registration": "EP-MDC",
       "board_aircraft": "A310",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
@@ -2024,6 +2024,15 @@
             "board_registration": [
               "EP-AOA",
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T22:31:34+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MDC"
             ]
           }
         }
@@ -2327,7 +2336,7 @@
         "fa": "تخمین نشست 12:00 | نشست11:50 | پایان دریافت بار"
       },
       "belt": null,
-      "board_registration": null,
+      "board_registration": "EP-MDC",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
@@ -2477,6 +2486,15 @@
               null
             ]
           }
+        },
+        {
+          "at": "2026-12-31T22:31:34+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MDC"
+            ]
+          }
         }
       ]
     },
@@ -2538,7 +2556,7 @@
         "fa": "تخمین نشست 12:35 | نشست12:40 | پایان دریافت بار"
       },
       "belt": null,
-      "board_registration": null,
+      "board_registration": "EP-MDC",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
@@ -2686,6 +2704,15 @@
             "board_registration": [
               "EP-AOA",
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T22:31:34+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MDC"
             ]
           }
         }
@@ -3624,7 +3651,7 @@
         "fa": "تخمین نشست 13:35 | نشست13:34 | پایان دریافت بار"
       },
       "belt": null,
-      "board_registration": null,
+      "board_registration": "EP-MDC",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
@@ -3774,6 +3801,15 @@
               null
             ]
           }
+        },
+        {
+          "at": "2026-12-31T22:31:34+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MDC"
+            ]
+          }
         }
       ]
     },
@@ -3804,7 +3840,7 @@
         "fa": "تخمین نشست 13:35 | نشست13:49 | پایان دریافت بار"
       },
       "belt": null,
-      "board_registration": null,
+      "board_registration": "EP-MDC",
       "board_aircraft": "A321",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
@@ -3952,6 +3988,15 @@
             "board_registration": [
               "EP-AOA",
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T22:31:34+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MDC"
             ]
           }
         }
@@ -5232,7 +5277,7 @@
         "fa": "تخمین نشست 18:35 | نشست18:35 | پایان دریافت بار"
       },
       "belt": null,
-      "board_registration": null,
+      "board_registration": "EP-MDC",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T22:38:53+03:30",
       "last_seen": null,
@@ -5405,6 +5450,15 @@
             "board_registration": [
               "EP-AOA",
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T22:31:34+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MDC"
             ]
           }
         }
@@ -6493,7 +6547,7 @@
         "fa": "تخمین نشست 23:55"
       },
       "belt": null,
-      "board_registration": null,
+      "board_registration": "EP-MDC",
       "board_aircraft": null,
       "first_seen": "2026-12-31T07:52:22+03:30",
       "last_seen": null,
@@ -6589,6 +6643,15 @@
                 "en": null,
                 "fa": "تخمین نشست 23:55"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T22:31:34+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MDC"
             ]
           }
         }
@@ -7440,7 +7503,7 @@
         "fa": "تخمین نشست 19:50 | نشست19:50 | پایان دریافت بار"
       },
       "belt": null,
-      "board_registration": null,
+      "board_registration": "EP-MDC",
       "board_aircraft": "737",
       "first_seen": "2026-12-31T02:22:01+03:30",
       "last_seen": null,
@@ -7584,6 +7647,15 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T22:31:34+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MDC"
+            ]
+          }
         }
       ]
     },
@@ -7614,7 +7686,7 @@
         "fa": "تخمین نشست 20:25 | نشست20:30 | پایان دریافت بار"
       },
       "belt": null,
-      "board_registration": null,
+      "board_registration": "EP-MDC",
       "board_aircraft": "737",
       "first_seen": "2026-12-31T10:12:12+03:30",
       "last_seen": null,
@@ -7747,6 +7819,15 @@
                 "en": null,
                 "fa": "تخمین نشست 20:25 | نشست20:30 | پایان دریافت بار"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T22:31:34+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MDC"
             ]
           }
         }
@@ -7900,7 +7981,7 @@
         "fa": "تخمین نشست 20:50 | نشست20:40 | پایان دریافت بار"
       },
       "belt": null,
-      "board_registration": null,
+      "board_registration": "EP-MDC",
       "board_aircraft": "A310",
       "first_seen": "2026-12-31T02:22:01+03:30",
       "last_seen": null,
@@ -8033,6 +8114,15 @@
                 "en": null,
                 "fa": "تخمین نشست 20:50 | نشست20:40 | پایان دریافت بار"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T22:31:34+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MDC"
             ]
           }
         }
@@ -8209,7 +8299,7 @@
         "fa": "تخمین نشست 21:20 | نشست21:20 | پایان دریافت بار"
       },
       "belt": null,
-      "board_registration": null,
+      "board_registration": "EP-MDC",
       "board_aircraft": "737",
       "first_seen": "2026-12-31T03:02:34+03:30",
       "last_seen": null,
@@ -8357,6 +8447,15 @@
                 "en": null,
                 "fa": "تخمین نشست 21:20 | نشست21:20 | پایان دریافت بار"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T22:31:34+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MDC"
             ]
           }
         }
@@ -8907,7 +9006,7 @@
         "fa": "تخمین نشست 23:10"
       },
       "belt": null,
-      "board_registration": null,
+      "board_registration": "EP-MDC",
       "board_aircraft": null,
       "first_seen": "2026-12-31T04:52:32+03:30",
       "last_seen": null,
@@ -8981,6 +9080,15 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T22:31:34+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MDC"
+            ]
+          }
         }
       ]
     },
@@ -9008,7 +9116,7 @@
         "fa": "تخمین نشست 22:50"
       },
       "belt": null,
-      "board_registration": null,
+      "board_registration": "EP-MDC",
       "board_aircraft": null,
       "first_seen": "2026-12-31T13:22:11+03:30",
       "last_seen": null,
@@ -9080,6 +9188,15 @@
                 "en": null,
                 "fa": "تخمین نشست 22:50"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T22:31:34+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MDC"
             ]
           }
         }
@@ -19034,7 +19151,7 @@
       },
       "flight_type": "international",
       "scheduled": "2026-12-31T20:30:00",
-      "estimated": "2026-12-31T23:45:00",
+      "estimated": "2027-01-01T01:00:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -19046,7 +19163,7 @@
       },
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد23:45 | پذیرش مسافر"
+        "fa": "تاخیردارد01:00 | پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": null,
@@ -19123,6 +19240,25 @@
               {
                 "en": null,
                 "fa": "تاخیردارد23:45 | پذیرش مسافر"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T22:31:34+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-31T23:45:00",
+              "2027-01-01T01:00:00"
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد23:45 | پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "تاخیردارد01:00 | پذیرش مسافر"
               }
             ]
           }
