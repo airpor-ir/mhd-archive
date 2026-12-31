@@ -340,8 +340,8 @@
       "board_registration": null,
       "board_aircraft": "MD83",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T19:31:35+03:30",
+      "gone_at": "2026-12-31T19:41:35+03:30",
       "history": [
         {
           "at": "2026-12-31T06:42:09+03:30",
@@ -6044,16 +6044,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T19:00:00",
-      "estimated": null,
+      "estimated": "2026-12-31T20:00:00",
       "actual": null,
-      "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیردارد"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Estimated Landing",
+        "fa": "تخمین نشست"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد"
+        "fa": "تخمین نشست 20:00"
       },
       "belt": null,
       "board_registration": "EP-MDC",
@@ -6083,6 +6083,39 @@
               {
                 "en": null,
                 "fa": "تاخیردارد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T19:41:35+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T20:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Estimated Landing",
+                "fa": "تخمین نشست"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 20:00"
               }
             ]
           }
@@ -6495,15 +6528,18 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T19:30:00",
       "estimated": "2026-12-31T19:40:00",
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2026-12-31T19:32:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
       "remark": {
-        "en": "Estimated Landing",
-        "fa": "تخمین نشست"
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "تخمین نشست 19:40"
+        "fa": "تخمین نشست 19:40 | نشست19:32 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -6541,6 +6577,42 @@
               {
                 "en": null,
                 "fa": "تخمین نشست 19:40"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T19:41:35+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T19:32:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Estimated Landing",
+                "fa": "تخمین نشست"
+              },
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تخمین نشست 19:40"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 19:40 | نشست19:32 | دریافت بار"
               }
             ]
           }
