@@ -8873,15 +8873,18 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T22:30:00",
       "estimated": "2026-12-31T22:40:00",
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2026-12-31T22:36:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
       "remark": {
-        "en": "Estimated Landing",
-        "fa": "تخمین نشست"
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "تخمین نشست 22:40"
+        "fa": "تخمین نشست 22:40 | نشست22:36 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -8919,6 +8922,42 @@
               {
                 "en": null,
                 "fa": "تخمین نشست 22:40"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T22:41:34+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T22:36:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Estimated Landing",
+                "fa": "تخمین نشست"
+              },
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تخمین نشست 22:40"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 22:40 | نشست22:36 | دریافت بار"
               }
             ]
           }
@@ -20093,15 +20132,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T22:00:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
+      "actual": "2026-12-31T22:31:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "آماده پرواز"
+        "fa": "پروازکرد22:31"
       },
       "gate": null,
       "check_in_text": "20-21",
@@ -20221,6 +20260,39 @@
               {
                 "en": null,
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T22:41:34+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T22:31:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد22:31"
               }
             ]
           }
