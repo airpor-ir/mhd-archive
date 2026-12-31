@@ -117,12 +117,22 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
+      "board_registration": "EP-MDC",
       "board_aircraft": "A310",
       "first_seen": "2026-12-31T15:32:13+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T16:31:36+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MDC"
+            ]
+          }
+        }
+      ]
     },
     "PRS4430": {
       "flight_number": "PRS4430",
@@ -179,12 +189,22 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
+      "board_registration": "EP-MDC",
       "board_aircraft": "A310",
       "first_seen": "2026-12-31T16:02:10+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T16:31:36+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MDC"
+            ]
+          }
+        }
+      ]
     }
   },
   "departures": {
@@ -547,6 +567,39 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T16:21:35+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "IRB900": {
+      "flight_number": "IRB900",
+      "airline": {
+        "en": "Iran Airtour",
+        "fa": "ایران ایرتور"
+      },
+      "airport": {
+        "en": "Tabriz",
+        "fa": "تبریز"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T10:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": "EP-MDC",
+      "board_aircraft": "MD82",
+      "first_seen": "2026-12-31T16:31:36+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
