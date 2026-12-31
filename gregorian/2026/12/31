@@ -4145,15 +4145,15 @@
       "flight_type": "international",
       "scheduled": "2026-12-31T08:45:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
+      "actual": "2026-12-31T09:03:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "آماده پرواز"
+        "fa": "پروازکرد09:03"
       },
       "gate": null,
       "check_in_text": null,
@@ -4334,6 +4334,39 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T09:12:10+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T09:03:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد09:03"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4350,15 +4383,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T08:55:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
+      "actual": "2026-12-31T08:57:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "آماده پرواز"
+        "fa": "پروازکرد08:57"
       },
       "gate": null,
       "check_in_text": "7-8",
@@ -4447,6 +4480,39 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T09:12:10+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T08:57:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد08:57"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4463,15 +4529,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T09:00:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
+      "actual": "2026-12-31T09:00:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "آماده پرواز"
+        "fa": "پروازکرد09:00"
       },
       "gate": null,
       "check_in_text": "29-30",
@@ -4576,6 +4642,39 @@
               {
                 "en": null,
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T09:12:10+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T09:00:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد09:00"
               }
             ]
           }
@@ -5037,12 +5136,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Closed",
-        "fa": "پایان پذیرش مسافر"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "board_status": {
         "en": null,
-        "fa": "پایان پذیرش مسافر"
+        "fa": "در حال سوار شدن"
       },
       "gate": null,
       "check_in_text": null,
@@ -5103,6 +5202,31 @@
               {
                 "en": null,
                 "fa": "پایان پذیرش مسافر"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T09:12:10+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "در حال سوار شدن"
               }
             ]
           }
@@ -5415,14 +5539,24 @@
         "fa": "طبق برنامه"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "20-21",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T09:12:10+03:30",
+          "changes": {
+            "check_in_text": [
+              null,
+              "20-21"
+            ]
+          }
+        }
+      ]
     },
     "KRU2526": {
       "flight_number": "KRU2526",
@@ -5534,14 +5668,24 @@
         "fa": "طبق برنامه"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "22-23",
       "id_control": null,
       "board_registration": "EP-AOA",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T09:12:10+03:30",
+          "changes": {
+            "check_in_text": [
+              null,
+              "22-23"
+            ]
+          }
+        }
+      ]
     },
     "MEH4234": {
       "flight_number": "MEH4234",
@@ -5871,14 +6015,24 @@
         "fa": "طبق برنامه"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "20-21",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T21:39:31+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T09:12:10+03:30",
+          "changes": {
+            "check_in_text": [
+              null,
+              "20-21"
+            ]
+          }
+        }
+      ]
     },
     "AXV9218": {
       "flight_number": "AXV9218",
