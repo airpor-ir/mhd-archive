@@ -117,7 +117,7 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": "EP-MDC",
+      "board_registration": null,
       "board_aircraft": "A310",
       "first_seen": "2026-12-31T15:32:13+03:30",
       "last_seen": null,
@@ -165,6 +165,15 @@
             "board_registration": [
               null,
               "EP-MDC"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T23:11:34+03:30",
+          "changes": {
+            "board_registration": [
+              "EP-MDC",
+              null
             ]
           }
         }
@@ -256,7 +265,7 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": "EP-MDC",
+      "board_registration": null,
       "board_aircraft": "A310",
       "first_seen": "2026-12-31T16:02:10+03:30",
       "last_seen": null,
@@ -304,6 +313,15 @@
             "board_registration": [
               null,
               "EP-MDC"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T23:11:34+03:30",
+          "changes": {
+            "board_registration": [
+              "EP-MDC",
+              null
             ]
           }
         }
@@ -457,7 +475,7 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": "EP-MDC",
+      "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T19:01:57+03:30",
       "last_seen": null,
@@ -487,6 +505,15 @@
             "board_registration": [
               null,
               "EP-MDC"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T23:11:34+03:30",
+          "changes": {
+            "board_registration": [
+              "EP-MDC",
+              null
             ]
           }
         }
@@ -795,7 +822,7 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": "EP-MDC",
+      "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T20:21:42+03:30",
       "last_seen": null,
@@ -816,6 +843,15 @@
             "board_registration": [
               null,
               "EP-MDC"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T23:11:34+03:30",
+          "changes": {
+            "board_registration": [
+              "EP-MDC",
+              null
             ]
           }
         }
@@ -969,7 +1005,7 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": "EP-MDC",
+      "board_registration": null,
       "board_aircraft": "733",
       "first_seen": "2026-12-31T21:11:31+03:30",
       "last_seen": null,
@@ -981,6 +1017,15 @@
             "board_registration": [
               null,
               "EP-MDC"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T23:11:34+03:30",
+          "changes": {
+            "board_registration": [
+              "EP-MDC",
+              null
             ]
           }
         }
@@ -1044,6 +1089,37 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T22:21:45+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "IRA3496": {
+      "flight_number": "IRA3496",
+      "airline": {
+        "en": "Iran Air",
+        "fa": "ایران ایر"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T17:05:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T23:11:34+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
@@ -2492,6 +2568,39 @@
       "board_registration": "EP-MDC",
       "board_aircraft": "MD82",
       "first_seen": "2026-12-31T22:31:34+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "TBZ5650": {
+      "flight_number": "TBZ5650",
+      "airline": {
+        "en": "ATA Airlines",
+        "fa": "آتا"
+      },
+      "airport": {
+        "en": "Isfahan",
+        "fa": "اصفهان"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T17:10:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "737",
+      "first_seen": "2026-12-31T23:11:34+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
