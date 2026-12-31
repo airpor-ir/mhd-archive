@@ -1,5 +1,27 @@
 {
   "arrivals": {
+    "SHI4339": {
+      "flight_number": "SHI4339",
+      "registration": "EP-FSI",
+      "type": "B733",
+      "icao24": "731a69",
+      "tracked_from": "2026-12-30T23:23:18+03:30",
+      "tracked_to": "2026-12-30T23:23:18+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "SHI4367": {
+      "flight_number": "SHI4367",
+      "registration": "EP-FST",
+      "type": "B733",
+      "icao24": "731a74",
+      "tracked_from": "2026-12-31T00:48:11+03:30",
+      "tracked_to": "2026-12-31T00:48:11+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
     "ATS6100": {
       "flight_number": "ATS6100",
       "registration": "EP-SMA",
@@ -36,12 +58,13 @@
     "MEH4200": {
       "flight_number": "MEH4200",
       "registration": "EP-MRD",
-      "type": null,
+      "type": "B734",
       "icao24": "733644",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-31T07:11:07+03:30",
+      "tracked_to": "2026-12-31T07:11:07+03:30",
       "sources": [
-        "board THR"
+        "board THR",
+        "flightradar24"
       ]
     },
     "KIS7067": {
@@ -66,6 +89,17 @@
         "board THR"
       ]
     },
+    "SHI4307": {
+      "flight_number": "SHI4307",
+      "registration": "EP-FST",
+      "type": "B733",
+      "icao24": "731a74",
+      "tracked_from": "2026-12-31T09:38:43+03:30",
+      "tracked_to": "2026-12-31T09:38:43+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
     "INA6700": {
       "flight_number": "INA6700",
       "registration": "EP-AOA",
@@ -75,6 +109,28 @@
       "tracked_to": null,
       "sources": [
         "board THR"
+      ]
+    },
+    "SHI7311": {
+      "flight_number": "SHI7311",
+      "registration": "EP-FSE",
+      "type": "B733",
+      "icao24": "731a65",
+      "tracked_from": "2026-12-31T09:58:18+03:30",
+      "tracked_to": "2026-12-31T09:58:18+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "CPN7955": {
+      "flight_number": "CPN7955",
+      "registration": "EP-KPB",
+      "type": "B735",
+      "icao24": "732e02",
+      "tracked_from": "2026-12-31T10:39:03+03:30",
+      "tracked_to": "2026-12-31T10:39:03+03:30",
+      "sources": [
+        "flightradar24"
       ]
     },
     "NSN4620": {
@@ -101,6 +157,39 @@
         "board THR"
       ]
     },
+    "SHI7310": {
+      "flight_number": "SHI7310",
+      "registration": "EP-FSE",
+      "type": "B733",
+      "icao24": "731a65",
+      "tracked_from": "2026-12-31T07:01:29+03:30",
+      "tracked_to": "2026-12-31T08:56:39+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "SHI4306": {
+      "flight_number": "SHI4306",
+      "registration": "EP-FST",
+      "type": "B733",
+      "icao24": "731a74",
+      "tracked_from": "2026-12-31T08:01:53+03:30",
+      "tracked_to": "2026-12-31T08:33:54+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "IRB900": {
+      "flight_number": "IRB900",
+      "registration": "EP-MDC",
+      "type": "MD82",
+      "icao24": "733483",
+      "tracked_from": "2026-12-31T09:03:21+03:30",
+      "tracked_to": "2026-12-31T09:03:21+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
     "MEH4201": {
       "flight_number": "MEH4201",
       "registration": "EP-MRD",
@@ -110,6 +199,39 @@
       "tracked_to": null,
       "sources": [
         "board THR"
+      ]
+    },
+    "SHI4356": {
+      "flight_number": "SHI4356",
+      "registration": "EP-FSI",
+      "type": "B733",
+      "icao24": "731a69",
+      "tracked_from": "2026-12-31T09:44:19+03:30",
+      "tracked_to": "2026-12-31T09:44:19+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "MRJ2853": {
+      "flight_number": "MRJ2853",
+      "registration": "EP-SSP",
+      "type": "A319",
+      "icao24": "734e70",
+      "tracked_from": "2026-12-31T11:31:38+03:30",
+      "tracked_to": "2026-12-31T11:31:38+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "SHI4335": {
+      "flight_number": "SHI4335",
+      "registration": "EP-FSQ",
+      "type": "B735",
+      "icao24": "731a71",
+      "tracked_from": "2026-12-31T11:26:27+03:30",
+      "tracked_to": "2026-12-31T11:26:27+03:30",
+      "sources": [
+        "flightradar24"
       ]
     },
     "INA6701": {
