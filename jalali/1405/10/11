@@ -654,6 +654,105 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "AFG702": {
+      "flight_number": "AFG702",
+      "airline": {
+        "en": "Ariana Afghan Airlines",
+        "fa": null
+      },
+      "airport": {
+        "en": "Kabul",
+        "fa": "کابل"
+      },
+      "flight_type": "international",
+      "scheduled": "2027-01-01T11:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "A310",
+      "first_seen": "2026-12-31T17:01:34+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "ISP1819": {
+      "flight_number": "ISP1819",
+      "airline": {
+        "en": "Jsky",
+        "fa": "جی اسکای"
+      },
+      "airport": {
+        "en": "Isfahan",
+        "fa": "اصفهان"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T11:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "737",
+      "first_seen": "2026-12-31T17:01:34+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "SHI4356": {
+      "flight_number": "SHI4356",
+      "airline": {
+        "en": "Sepehran Airlines",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Tabriz",
+        "fa": "تبریز"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T11:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "737",
+      "first_seen": "2026-12-31T17:01:34+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   }
 }
