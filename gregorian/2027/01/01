@@ -316,6 +316,37 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "TBN6286": {
+      "flight_number": "TBN6286",
+      "airline": {
+        "en": "Taban Air",
+        "fa": "تابان"
+      },
+      "airport": {
+        "en": "Asaluyeh",
+        "fa": "عسلویه"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T12:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "Cancelled",
+        "fa": "باطل شد"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "باطل شد"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T18:31:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   },
   "departures": {
@@ -909,6 +940,39 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T18:21:35+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "AXV7750": {
+      "flight_number": "AXV7750",
+      "airline": {
+        "en": "Ava Airlines",
+        "fa": "آوا"
+      },
+      "airport": {
+        "en": "Kish",
+        "fa": "كيش"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T12:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "737",
+      "first_seen": "2026-12-31T18:31:31+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
