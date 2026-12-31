@@ -1,0 +1,70 @@
+{
+  "arrivals": {
+    "TBN6214": {
+      "flight_number": "TBN6214",
+      "airline": {
+        "en": "Taban Air",
+        "fa": "تابان"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T07:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "Cancelled",
+        "fa": "باطل شد"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "باطل شد"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T13:02:12+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    }
+  },
+  "departures": {
+    "AXV9204": {
+      "flight_number": "AXV9204",
+      "airline": {
+        "en": "Ava Airlines",
+        "fa": "آوا"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "flight_type": "international",
+      "scheduled": "2027-01-01T07:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T13:02:12+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    }
+  }
+}
