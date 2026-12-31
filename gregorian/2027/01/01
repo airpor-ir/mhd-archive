@@ -631,6 +631,39 @@
       "gone_at": null,
       "history": []
     },
+    "SHI4326": {
+      "flight_number": "SHI4326",
+      "airline": {
+        "en": "Sepehran Airlines",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Rasht",
+        "fa": "رشت"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T07:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "737",
+      "first_seen": "2026-12-31T20:01:35+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "AXV7758": {
       "flight_number": "AXV7758",
       "airline": {
@@ -1429,6 +1462,72 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T19:41:35+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "SHI4323": {
+      "flight_number": "SHI4323",
+      "airline": {
+        "en": "Sepehran Airlines",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Bandar Abbas",
+        "fa": "بندرعباس"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T13:55:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "737",
+      "first_seen": "2026-12-31T20:01:35+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "AXV9218": {
+      "flight_number": "AXV9218",
+      "airline": {
+        "en": "Ava Airlines",
+        "fa": "آوا"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "flight_type": "international",
+      "scheduled": "2027-01-01T14:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": "EP-RBD",
+      "board_aircraft": "A310",
+      "first_seen": "2026-12-31T20:01:35+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
