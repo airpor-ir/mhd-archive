@@ -784,6 +784,39 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "AFG704": {
+      "flight_number": "AFG704",
+      "airline": {
+        "en": "Ariana Afghan Airlines",
+        "fa": null
+      },
+      "airport": {
+        "en": "Kabul",
+        "fa": "کابل"
+      },
+      "flight_type": "international",
+      "scheduled": "2027-01-01T11:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "A310",
+      "first_seen": "2026-12-31T17:31:55+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   }
 }
