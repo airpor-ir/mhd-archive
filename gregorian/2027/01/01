@@ -909,6 +909,39 @@
       "gone_at": null,
       "history": []
     },
+    "IRZ8246": {
+      "flight_number": "IRZ8246",
+      "airline": {
+        "en": "Saha Airlines",
+        "fa": "ساها"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "flight_type": "international",
+      "scheduled": "2027-01-01T11:25:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T18:51:48+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "AFG704": {
       "flight_number": "AFG704",
       "airline": {
