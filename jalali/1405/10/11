@@ -117,7 +117,7 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": "EP-AOA",
+      "board_registration": null,
       "board_aircraft": "A310",
       "first_seen": "2026-12-31T15:32:13+03:30",
       "last_seen": null,
@@ -147,6 +147,15 @@
             "board_registration": [
               null,
               "EP-AOA"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T20:31:37+03:30",
+          "changes": {
+            "board_registration": [
+              "EP-AOA",
+              null
             ]
           }
         }
@@ -207,7 +216,7 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": "EP-AOA",
+      "board_registration": null,
       "board_aircraft": "A310",
       "first_seen": "2026-12-31T16:02:10+03:30",
       "last_seen": null,
@@ -237,6 +246,15 @@
             "board_registration": [
               null,
               "EP-AOA"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T20:31:37+03:30",
+          "changes": {
+            "board_registration": [
+              "EP-AOA",
+              null
             ]
           }
         }
@@ -359,7 +377,7 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": "EP-AOA",
+      "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T19:01:57+03:30",
       "last_seen": null,
@@ -371,6 +389,15 @@
             "board_registration": [
               null,
               "EP-AOA"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T20:31:37+03:30",
+          "changes": {
+            "board_registration": [
+              "EP-AOA",
+              null
             ]
           }
         }
@@ -648,12 +675,22 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": "EP-AOA",
+      "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T20:21:42+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T20:31:37+03:30",
+          "changes": {
+            "board_registration": [
+              "EP-AOA",
+              null
+            ]
+          }
+        }
+      ]
     },
     "VRH5840": {
       "flight_number": "VRH5840",
@@ -682,6 +719,37 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T20:21:42+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "DZD9447": {
+      "flight_number": "DZD9447",
+      "airline": {
+        "en": "Yazd Airways",
+        "fa": "یزد ایر"
+      },
+      "airport": {
+        "en": "Yazd",
+        "fa": "یزد"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T14:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T20:31:37+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
@@ -745,14 +813,24 @@
         "fa": "طبق برنامه"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "3-4",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T20:01:35+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T20:31:37+03:30",
+          "changes": {
+            "check_in_text": [
+              null,
+              "3-4"
+            ]
+          }
+        }
+      ]
     },
     "AXV7758": {
       "flight_number": "AXV7758",
@@ -811,14 +889,24 @@
         "fa": "طبق برنامه"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "5-6",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T14:02:09+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T20:31:37+03:30",
+          "changes": {
+            "check_in_text": [
+              null,
+              "5-6"
+            ]
+          }
+        }
+      ]
     },
     "TBN6285": {
       "flight_number": "TBN6285",
@@ -953,14 +1041,24 @@
         "fa": "طبق برنامه"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "7-8",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T14:42:13+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T20:31:37+03:30",
+          "changes": {
+            "check_in_text": [
+              null,
+              "7-8"
+            ]
+          }
+        }
+      ]
     },
     "SHI7300": {
       "flight_number": "SHI7300",
@@ -1093,6 +1191,49 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "SHI4356": {
+      "flight_number": "SHI4356",
+      "airline": {
+        "en": "Sepehran Airlines",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Tabriz",
+        "fa": "تبریز"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T10:25:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "737",
+      "first_seen": "2026-12-31T17:01:34+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": [
+        {
+          "at": "2026-12-31T20:31:37+03:30",
+          "changes": {
+            "scheduled": [
+              "2027-01-01T11:00:00",
+              "2027-01-01T10:25:00"
+            ]
+          }
+        }
+      ]
     },
     "IRB900": {
       "flight_number": "IRB900",
@@ -1235,39 +1376,6 @@
       "airport": {
         "en": "Isfahan",
         "fa": "اصفهان"
-      },
-      "flight_type": "domestic",
-      "scheduled": "2027-01-01T11:00:00",
-      "estimated": null,
-      "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
-      },
-      "remark": null,
-      "board_status": {
-        "en": null,
-        "fa": "طبق برنامه"
-      },
-      "gate": null,
-      "check_in_text": null,
-      "id_control": null,
-      "board_registration": null,
-      "board_aircraft": "737",
-      "first_seen": "2026-12-31T17:01:34+03:30",
-      "last_seen": null,
-      "gone_at": null,
-      "history": []
-    },
-    "SHI4356": {
-      "flight_number": "SHI4356",
-      "airline": {
-        "en": "Sepehran Airlines",
-        "fa": "سپهران"
-      },
-      "airport": {
-        "en": "Tabriz",
-        "fa": "تبریز"
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T11:00:00",
@@ -1684,6 +1792,72 @@
       "board_registration": "EP-AOA",
       "board_aircraft": "737",
       "first_seen": "2026-12-31T20:21:42+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "KIS7066": {
+      "flight_number": "KIS7066",
+      "airline": {
+        "en": "Kish Air",
+        "fa": "کیش ایر"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T14:25:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "737",
+      "first_seen": "2026-12-31T20:31:37+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "LMB2001": {
+      "flight_number": "LMB2001",
+      "airline": {
+        "en": "Lad Airways",
+        "fa": "لاد"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T14:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "737-400",
+      "first_seen": "2026-12-31T20:31:37+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
