@@ -1482,15 +1482,18 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T11:15:00",
       "estimated": "2026-12-31T11:25:00",
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2026-12-31T11:20:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
       "remark": {
         "en": "Estimated Landing",
         "fa": "تخمین نشست"
       },
       "board_status": {
         "en": null,
-        "fa": "تخمین نشست 11:25"
+        "fa": "تخمین نشست 11:25 | نشست11:20"
       },
       "belt": null,
       "board_registration": "EP-AOA",
@@ -1531,6 +1534,32 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T11:22:43+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T11:20:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تخمین نشست 11:25"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 11:25 | نشست11:20"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1549,13 +1578,13 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Delayed",
+        "fa": "تاخیردارد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تاخیردارد"
       },
       "belt": null,
       "board_registration": null,
@@ -1563,7 +1592,33 @@
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T11:22:43+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تاخیردارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "MEH4233": {
       "flight_number": "MEH4233",
@@ -1927,16 +1982,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T12:30:00",
-      "estimated": null,
+      "estimated": "2026-12-31T12:20:00",
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Estimated Landing",
+        "fa": "تخمین نشست"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تخمین نشست 12:20"
       },
       "belt": null,
       "board_registration": null,
@@ -1944,7 +1999,41 @@
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T11:22:43+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T12:20:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Estimated Landing",
+                "fa": "تخمین نشست"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 12:20"
+              }
+            ]
+          }
+        }
+      ]
     },
     "IRC3976": {
       "flight_number": "IRC3976",
@@ -2371,6 +2460,37 @@
       "board_registration": null,
       "board_aircraft": "RJ100",
       "first_seen": "2026-12-30T20:44:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "TBZ5617": {
+      "flight_number": "TBZ5617",
+      "airline": {
+        "en": "ATA Airlines",
+        "fa": "آتا"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-31T15:20:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": "MD80",
+      "first_seen": "2026-12-31T11:22:43+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
@@ -3125,6 +3245,37 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T03:02:34+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "TBZ5629": {
+      "flight_number": "TBZ5629",
+      "airline": {
+        "en": "ATA Airlines",
+        "fa": "آتا"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-31T21:20:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": "737",
+      "first_seen": "2026-12-31T11:22:43+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
@@ -7814,6 +7965,39 @@
       "gone_at": null,
       "history": []
     },
+    "TBZ5618": {
+      "flight_number": "TBZ5618",
+      "airline": {
+        "en": "ATA Airlines",
+        "fa": "آتا"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-31T16:10:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "MD80",
+      "first_seen": "2026-12-31T11:22:43+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "SHI4366": {
       "flight_number": "SHI4366",
       "airline": {
@@ -8480,6 +8664,39 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T04:02:13+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "TBZ5630": {
+      "flight_number": "TBZ5630",
+      "airline": {
+        "en": "ATA Airlines",
+        "fa": "آتا"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-31T22:10:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "737",
+      "first_seen": "2026-12-31T11:22:43+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
