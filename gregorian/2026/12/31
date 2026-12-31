@@ -4820,6 +4820,39 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "IZG4041": {
+      "flight_number": "IZG4041",
+      "airline": {
+        "en": "Zagros Airlines",
+        "fa": "زاگرس"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-31T23:45:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "A320",
+      "first_seen": "2026-12-31T05:52:12+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   }
 }
