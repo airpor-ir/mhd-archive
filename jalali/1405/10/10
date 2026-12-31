@@ -6724,12 +6724,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "تخمین نشست 20:00 | نشست20:07 | دریافت بار"
+        "fa": "تخمین نشست 20:00 | نشست20:07 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -6818,6 +6818,31 @@
               {
                 "en": null,
                 "fa": "تخمین نشست 20:00 | نشست20:07 | دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T20:51:46+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تخمین نشست 20:00 | نشست20:07 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 20:00 | نشست20:07 | پایان دریافت بار"
               }
             ]
           }
@@ -6972,12 +6997,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "تخمین نشست 20:10 | نشست20:10 | دریافت بار"
+        "fa": "تخمین نشست 20:10 | نشست20:10 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -7051,6 +7076,31 @@
               {
                 "en": null,
                 "fa": "تخمین نشست 20:10 | نشست20:10 | دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T20:51:46+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تخمین نشست 20:10 | نشست20:10 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 20:10 | نشست20:10 | پایان دریافت بار"
               }
             ]
           }
@@ -7714,15 +7764,18 @@
       "flight_type": "international",
       "scheduled": "2026-12-31T20:20:00",
       "estimated": "2026-12-31T20:50:00",
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2026-12-31T20:40:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
       "remark": {
-        "en": "Estimated Landing",
-        "fa": "تخمین نشست"
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "تخمین نشست 20:50"
+        "fa": "تخمین نشست 20:50 | نشست20:40 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -7797,6 +7850,42 @@
             "board_registration": [
               "EP-AOA",
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T20:51:46+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T20:40:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Estimated Landing",
+                "fa": "تخمین نشست"
+              },
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تخمین نشست 20:50"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 20:50 | نشست20:40 | دریافت بار"
+              }
             ]
           }
         }
@@ -7879,16 +7968,16 @@
       },
       "flight_type": "international",
       "scheduled": "2026-12-31T21:00:00",
-      "estimated": null,
+      "estimated": "2026-12-31T21:20:00",
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Estimated Landing",
+        "fa": "تخمین نشست"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تخمین نشست 21:20"
       },
       "belt": null,
       "board_registration": null,
@@ -7930,6 +8019,39 @@
             "board_registration": [
               "EP-AOA",
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T20:51:46+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T21:20:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Estimated Landing",
+                "fa": "تخمین نشست"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 21:20"
+              }
             ]
           }
         }
@@ -9454,8 +9576,8 @@
       "board_registration": null,
       "board_aircraft": "MD83",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T20:41:33+03:30",
+      "gone_at": "2026-12-31T20:51:46+03:30",
       "history": [
         {
           "at": "2026-12-31T06:52:12+03:30",
@@ -17822,15 +17944,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T20:30:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
+      "actual": "2026-12-31T20:42:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "آماده پرواز"
+        "fa": "پروازکرد20:42"
       },
       "gate": null,
       "check_in_text": "3-4",
@@ -17978,6 +18100,39 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T20:51:46+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T20:42:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد20:42"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17997,12 +18152,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
         "en": null,
-        "fa": "در حال سوار شدن"
+        "fa": "آماده پرواز"
       },
       "gate": null,
       "check_in_text": "1",
@@ -18095,6 +18250,31 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T20:51:46+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18116,10 +18296,13 @@
         "en": "Delayed",
         "fa": "تاخیردارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
+      },
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد23:45"
+        "fa": "تاخیردارد23:45 | پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": null,
@@ -18177,6 +18360,28 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T20:51:46+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد23:45"
+              },
+              {
+                "en": null,
+                "fa": "تاخیردارد23:45 | پذیرش مسافر"
+              }
+            ]
+          }
         }
       ]
     },
@@ -18196,12 +18401,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Closed",
-        "fa": "پایان پذیرش مسافر"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "board_status": {
         "en": null,
-        "fa": "پایان پذیرش مسافر"
+        "fa": "در حال سوار شدن"
       },
       "gate": null,
       "check_in_text": "20-21",
@@ -18266,6 +18471,31 @@
               {
                 "en": null,
                 "fa": "پایان پذیرش مسافر"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T20:51:46+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "در حال سوار شدن"
               }
             ]
           }
