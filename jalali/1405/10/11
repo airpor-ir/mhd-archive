@@ -43,16 +43,19 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T07:15:00",
-      "estimated": null,
-      "actual": null,
+      "estimated": "2027-01-01T07:45:00",
+      "actual": "2027-01-01T07:46:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تخمین نشست 07:45 | نشست07:46 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -60,7 +63,48 @@
       "first_seen": "2026-12-31T13:22:11+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T07:45:00"
+            ],
+            "actual": [
+              null,
+              "2027-01-01T07:46:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 07:45 | نشست07:46 | پایان دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "AXV7730": {
       "flight_number": "AXV7730",
@@ -74,16 +118,19 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T09:20:00",
-      "estimated": null,
-      "actual": null,
+      "estimated": "2027-01-01T09:10:00",
+      "actual": "2027-01-01T09:11:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تخمین نشست 09:10 | نشست09:11 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -91,7 +138,48 @@
       "first_seen": "2026-12-31T15:22:13+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T09:10:00"
+            ],
+            "actual": [
+              null,
+              "2027-01-01T09:11:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 09:10 | نشست09:11 | پایان دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "AFG701": {
       "flight_number": "AFG701",
@@ -108,13 +196,13 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Cancelled",
+        "fa": "باطل شد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "باطل شد"
       },
       "belt": null,
       "board_registration": null,
@@ -176,6 +264,31 @@
               null
             ]
           }
+        },
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Cancelled",
+                "fa": "باطل شد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "باطل شد"
+              }
+            ]
+          }
         }
       ]
     },
@@ -191,16 +304,19 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T09:30:00",
-      "estimated": null,
-      "actual": null,
+      "estimated": "2027-01-01T09:30:00",
+      "actual": "2027-01-01T09:31:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تخمین نشست 09:30 | نشست09:31 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -208,7 +324,48 @@
       "first_seen": "2026-12-31T20:41:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T09:30:00"
+            ],
+            "actual": [
+              null,
+              "2027-01-01T09:31:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 09:30 | نشست09:31 | پایان دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "PRS4430": {
       "flight_number": "PRS4430",
@@ -222,16 +379,19 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T09:45:00",
-      "estimated": null,
-      "actual": null,
+      "estimated": "2027-01-01T09:15:00",
+      "actual": "2027-01-01T09:19:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تخمین نشست 09:15 | نشست09:19 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -239,7 +399,48 @@
       "first_seen": "2026-12-31T15:52:11+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T09:15:00"
+            ],
+            "actual": [
+              null,
+              "2027-01-01T09:19:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 09:15 | نشست09:19 | پایان دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "AFG703": {
       "flight_number": "AFG703",
@@ -253,16 +454,19 @@
       },
       "flight_type": "international",
       "scheduled": "2027-01-01T10:00:00",
-      "estimated": null,
-      "actual": null,
+      "estimated": "2027-01-01T13:50:00",
+      "actual": "2027-01-01T13:50:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تخمین نشست 13:50 | نشست13:50 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -324,6 +528,46 @@
               null
             ]
           }
+        },
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T13:50:00"
+            ],
+            "actual": [
+              null,
+              "2027-01-01T13:50:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 13:50 | نشست13:50 | دریافت بار"
+              }
+            ]
+          }
         }
       ]
     },
@@ -339,16 +583,19 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T11:20:00",
-      "estimated": null,
-      "actual": null,
+      "estimated": "2027-01-01T11:25:00",
+      "actual": "2027-01-01T11:24:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تخمین نشست 11:25 | نشست11:24 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -356,7 +603,48 @@
       "first_seen": "2026-12-31T17:21:49+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T11:25:00"
+            ],
+            "actual": [
+              null,
+              "2027-01-01T11:24:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 11:25 | نشست11:24 | پایان دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "TBZ5617": {
       "flight_number": "TBZ5617",
@@ -370,16 +658,19 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T11:20:00",
-      "estimated": null,
-      "actual": null,
+      "estimated": "2027-01-01T11:30:00",
+      "actual": "2027-01-01T11:28:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تخمین نشست 11:30 | نشست11:28 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -387,7 +678,48 @@
       "first_seen": "2026-12-31T22:01:30+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T11:30:00"
+            ],
+            "actual": [
+              null,
+              "2027-01-01T11:28:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 11:30 | نشست11:28 | پایان دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "CPN026": {
       "flight_number": "CPN026",
@@ -401,16 +733,19 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T12:10:00",
-      "estimated": null,
-      "actual": null,
+      "estimated": "2027-01-01T12:15:00",
+      "actual": "2027-01-01T12:17:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تخمین نشست 12:15 | نشست12:17 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -418,7 +753,48 @@
       "first_seen": "2026-12-31T18:11:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T12:15:00"
+            ],
+            "actual": [
+              null,
+              "2027-01-01T12:17:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 12:15 | نشست12:17 | پایان دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "FPI7449": {
       "flight_number": "FPI7449",
@@ -432,16 +808,19 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T12:20:00",
-      "estimated": null,
-      "actual": null,
+      "estimated": "2027-01-01T12:35:00",
+      "actual": "2027-01-01T12:25:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تخمین نشست 12:35 | نشست12:25 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -449,7 +828,48 @@
       "first_seen": "2026-12-31T18:21:35+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T12:35:00"
+            ],
+            "actual": [
+              null,
+              "2027-01-01T12:25:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 12:35 | نشست12:25 | پایان دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "CPN7955": {
       "flight_number": "CPN7955",
@@ -463,16 +883,19 @@
       },
       "flight_type": "international",
       "scheduled": "2027-01-01T12:30:00",
-      "estimated": null,
-      "actual": null,
+      "estimated": "2027-01-01T12:25:00",
+      "actual": "2027-01-01T12:21:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تخمین نشست 12:25 | نشست12:21 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -514,6 +937,46 @@
             "board_registration": [
               "EP-MDC",
               null
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T12:25:00"
+            ],
+            "actual": [
+              null,
+              "2027-01-01T12:21:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 12:25 | نشست12:21 | پایان دریافت بار"
+              }
             ]
           }
         }
@@ -562,16 +1025,19 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T12:40:00",
-      "estimated": null,
-      "actual": null,
+      "estimated": "2027-01-01T14:25:00",
+      "actual": "2027-01-01T14:24:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تخمین نشست 14:25 | نشست14:24 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -579,7 +1045,48 @@
       "first_seen": "2026-12-31T18:41:39+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T14:25:00"
+            ],
+            "actual": [
+              null,
+              "2027-01-01T14:24:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 14:25 | نشست14:24 | دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "SHI4322": {
       "flight_number": "SHI4322",
@@ -593,16 +1100,19 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T12:55:00",
-      "estimated": null,
-      "actual": null,
+      "estimated": "2027-01-01T12:50:00",
+      "actual": "2027-01-01T12:50:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تخمین نشست 12:50 | نشست12:50 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -610,7 +1120,48 @@
       "first_seen": "2026-12-31T19:01:57+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T12:50:00"
+            ],
+            "actual": [
+              null,
+              "2027-01-01T12:50:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 12:50 | نشست12:50 | پایان دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "ATS6102": {
       "flight_number": "ATS6102",
@@ -624,16 +1175,19 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T13:00:00",
-      "estimated": null,
-      "actual": null,
+      "estimated": "2027-01-01T13:45:00",
+      "actual": "2027-01-01T13:45:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تخمین نشست 13:45 | نشست13:45 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -641,7 +1195,48 @@
       "first_seen": "2026-12-31T19:01:57+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T13:45:00"
+            ],
+            "actual": [
+              null,
+              "2027-01-01T13:45:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 13:45 | نشست13:45 | پایان دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "NSN4632": {
       "flight_number": "NSN4632",
@@ -655,16 +1250,19 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T13:10:00",
-      "estimated": null,
-      "actual": null,
+      "estimated": "2027-01-01T12:55:00",
+      "actual": "2027-01-01T12:54:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تخمین نشست 12:55 | نشست12:54 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -672,7 +1270,48 @@
       "first_seen": "2026-12-31T22:51:41+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T12:55:00"
+            ],
+            "actual": [
+              null,
+              "2027-01-01T12:54:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 12:55 | نشست12:54 | پایان دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "INA6700": {
       "flight_number": "INA6700",
@@ -686,16 +1325,19 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T13:15:00",
-      "estimated": null,
-      "actual": null,
+      "estimated": "2027-01-01T13:05:00",
+      "actual": "2027-01-01T13:05:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تخمین نشست 13:05 | نشست13:05 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-AOA",
@@ -703,7 +1345,48 @@
       "first_seen": "2026-12-31T19:21:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T13:05:00"
+            ],
+            "actual": [
+              null,
+              "2027-01-01T13:05:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 13:05 | نشست13:05 | پایان دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "IRM1091": {
       "flight_number": "IRM1091",
@@ -732,8 +1415,8 @@
       "board_registration": null,
       "board_aircraft": "146-300",
       "first_seen": "2026-12-31T19:21:33+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T03:31:49+03:30",
+      "gone_at": "2027-01-01T14:31:31+03:30",
       "history": []
     },
     "LMB2000": {
@@ -748,16 +1431,19 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T13:30:00",
-      "estimated": null,
-      "actual": null,
+      "estimated": "2027-01-01T13:35:00",
+      "actual": "2027-01-01T13:35:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تخمین نشست 13:35 | نشست13:35 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -765,7 +1451,48 @@
       "first_seen": "2026-12-31T19:31:35+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T13:35:00"
+            ],
+            "actual": [
+              null,
+              "2027-01-01T13:35:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 13:35 | نشست13:35 | پایان دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "KIS7067": {
       "flight_number": "KIS7067",
@@ -779,16 +1506,19 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T13:35:00",
-      "estimated": null,
-      "actual": null,
+      "estimated": "2027-01-01T13:40:00",
+      "actual": "2027-01-01T13:40:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تخمین نشست 13:40 | نشست13:40 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -796,7 +1526,48 @@
       "first_seen": "2026-12-31T19:41:35+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T13:40:00"
+            ],
+            "actual": [
+              null,
+              "2027-01-01T13:40:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 13:40 | نشست13:40 | پایان دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "MRJ4870": {
       "flight_number": "MRJ4870",
@@ -810,16 +1581,16 @@
       },
       "flight_type": "international",
       "scheduled": "2027-01-01T14:15:00",
-      "estimated": null,
+      "estimated": "2027-01-01T15:35:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Delayed",
+        "fa": "تاخیردارد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تاخیردارد15:35"
       },
       "belt": null,
       "board_registration": null,
@@ -854,6 +1625,35 @@
               null
             ]
           }
+        },
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T15:35:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تاخیردارد15:35"
+              }
+            ]
+          }
         }
       ]
     },
@@ -869,16 +1669,19 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T14:15:00",
-      "estimated": null,
-      "actual": null,
+      "estimated": "2027-01-01T14:15:00",
+      "actual": "2027-01-01T14:15:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تخمین نشست 14:15 | نشست14:15 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -886,7 +1689,48 @@
       "first_seen": "2026-12-31T20:21:42+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T14:15:00"
+            ],
+            "actual": [
+              null,
+              "2027-01-01T14:15:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 14:15 | نشست14:15 | دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "DZD9447": {
       "flight_number": "DZD9447",
@@ -903,13 +1747,13 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Delayed",
+        "fa": "تاخیردارد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تاخیردارد"
       },
       "belt": null,
       "board_registration": null,
@@ -917,7 +1761,33 @@
       "first_seen": "2026-12-31T20:31:37+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تاخیردارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "SHI4344": {
       "flight_number": "SHI4344",
@@ -931,16 +1801,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T14:55:00",
-      "estimated": null,
+      "estimated": "2027-01-01T15:05:00",
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Estimated Landing",
+        "fa": "تخمین نشست"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تخمین نشست 15:05"
       },
       "belt": null,
       "board_registration": null,
@@ -948,7 +1818,41 @@
       "first_seen": "2026-12-31T21:01:35+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T15:05:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Estimated Landing",
+                "fa": "تخمین نشست"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 15:05"
+              }
+            ]
+          }
+        }
+      ]
     },
     "ISP1818": {
       "flight_number": "ISP1818",
@@ -1356,13 +2260,13 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Delayed",
+        "fa": "تاخیردارد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تاخیردارد"
       },
       "belt": null,
       "board_registration": null,
@@ -1370,7 +2274,33 @@
       "first_seen": "2027-01-01T01:21:34+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تاخیردارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "IRB9734": {
       "flight_number": "IRB9734",
@@ -1759,13 +2689,13 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Cancelled",
+        "fa": "باطل شد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "باطل شد"
       },
       "belt": null,
       "board_registration": null,
@@ -1773,7 +2703,33 @@
       "first_seen": "2027-01-01T03:31:49+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Cancelled",
+                "fa": "باطل شد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "باطل شد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "MEH4183": {
       "flight_number": "MEH4183",
@@ -1836,6 +2792,254 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "KRU2635": {
+      "flight_number": "KRU2635",
+      "airline": {
+        "en": "Karun Airlines",
+        "fa": "کارون"
+      },
+      "airport": {
+        "en": "Ahvaz",
+        "fa": "اهواز"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T21:50:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": "100",
+      "first_seen": "2027-01-01T14:31:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "SHI7311": {
+      "flight_number": "SHI7311",
+      "airline": {
+        "en": "Sepehran Airlines",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "flight_type": "international",
+      "scheduled": "2027-01-01T22:20:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": "733",
+      "first_seen": "2027-01-01T14:31:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "QSM1252": {
+      "flight_number": "QSM1252",
+      "airline": {
+        "en": "Qeshm Air",
+        "fa": "قشم"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T22:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2027-01-01T14:31:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "IRM1037": {
+      "flight_number": "IRM1037",
+      "airline": {
+        "en": "Mahan Air",
+        "fa": "ماهان"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T22:40:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": "146-300",
+      "first_seen": "2027-01-01T14:31:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "KRU2638": {
+      "flight_number": "KRU2638",
+      "airline": {
+        "en": "Karun Airlines",
+        "fa": "کارون"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T23:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": "737",
+      "first_seen": "2027-01-01T14:31:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "AXV7733": {
+      "flight_number": "AXV7733",
+      "airline": {
+        "en": "Ava Airlines",
+        "fa": "آوا"
+      },
+      "airport": {
+        "en": "Shiraz",
+        "fa": "شیراز"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T23:20:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": "737",
+      "first_seen": "2027-01-01T14:31:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "SHI4357": {
+      "flight_number": "SHI4357",
+      "airline": {
+        "en": "Sepehran Airlines",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Tabriz",
+        "fa": "تبریز"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T23:25:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": "737",
+      "first_seen": "2027-01-01T14:31:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "ATS6146": {
+      "flight_number": "ATS6146",
+      "airline": {
+        "en": "Atlas Air",
+        "fa": "اطلس ایر"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T23:45:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": "MD83",
+      "first_seen": "2027-01-01T14:31:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   },
   "departures": {
@@ -1852,15 +3056,15 @@
       "flight_type": "international",
       "scheduled": "2027-01-01T07:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T07:03:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پروازکرد07:03"
       },
       "gate": null,
       "check_in_text": null,
@@ -1870,7 +3074,37 @@
       "first_seen": "2026-12-31T13:02:12+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T07:03:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد07:03"
+              }
+            ]
+          }
+        }
+      ]
     },
     "SHI4326": {
       "flight_number": "SHI4326",
@@ -1885,15 +3119,15 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T07:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T07:09:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پروازکرد07:09"
       },
       "gate": null,
       "check_in_text": "3-4",
@@ -1910,6 +3144,35 @@
             "check_in_text": [
               null,
               "3-4"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T07:09:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد07:09"
+              }
             ]
           }
         }
@@ -1961,15 +3224,15 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T08:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T08:24:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پروازکرد08:24"
       },
       "gate": null,
       "check_in_text": "5-6",
@@ -1986,6 +3249,35 @@
             "check_in_text": [
               null,
               "5-6"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T08:24:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد08:24"
+              }
             ]
           }
         }
@@ -2053,8 +3345,8 @@
       "board_registration": null,
       "board_aircraft": "146-300",
       "first_seen": "2026-12-31T14:12:12+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T03:31:49+03:30",
+      "gone_at": "2027-01-01T14:31:31+03:30",
       "history": []
     },
     "ATS6103": {
@@ -2070,15 +3362,15 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T08:15:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T08:50:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پروازکرد08:50"
       },
       "gate": null,
       "check_in_text": "22-23",
@@ -2097,6 +3389,35 @@
               "22-23"
             ]
           }
+        },
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T08:50:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد08:50"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2113,15 +3434,15 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T08:40:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T08:59:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پروازکرد08:59"
       },
       "gate": null,
       "check_in_text": "7-8",
@@ -2140,6 +3461,35 @@
               "7-8"
             ]
           }
+        },
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T08:59:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد08:59"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2156,15 +3506,15 @@
       "flight_type": "international",
       "scheduled": "2027-01-01T09:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T09:19:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پروازکرد09:19"
       },
       "gate": null,
       "check_in_text": null,
@@ -2174,7 +3524,37 @@
       "first_seen": "2026-12-31T15:02:15+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T09:19:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد09:19"
+              }
+            ]
+          }
+        }
+      ]
     },
     "MRJ2853": {
       "flight_number": "MRJ2853",
@@ -2189,25 +3569,59 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T10:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T10:09:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پروازکرد10:09"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "9-10",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T16:02:10+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T10:09:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد10:09"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "9-10"
+            ]
+          }
+        }
+      ]
     },
     "PYA2364": {
       "flight_number": "PYA2364",
@@ -2222,25 +3636,59 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T10:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T09:58:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پروازکرد09:58"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "2",
       "id_control": null,
       "board_registration": "EP-PUN",
       "board_aircraft": "EMB",
       "first_seen": "2026-12-31T16:02:10+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T09:58:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد09:58"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "2"
+            ]
+          }
+        }
+      ]
     },
     "AXV7731": {
       "flight_number": "AXV7731",
@@ -2255,25 +3703,59 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T10:20:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T10:36:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پروازکرد10:36"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "7-8",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T16:21:35+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T10:36:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد10:36"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "7-8"
+            ]
+          }
+        }
+      ]
     },
     "SHI4356": {
       "flight_number": "SHI4356",
@@ -2288,18 +3770,18 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T10:25:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T10:49:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پروازکرد10:49"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "5-6",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "737",
@@ -2313,6 +3795,39 @@
             "scheduled": [
               "2027-01-01T11:00:00",
               "2027-01-01T10:25:00"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T10:49:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد10:49"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "5-6"
             ]
           }
         }
@@ -2331,25 +3846,135 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T10:30:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T10:31:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پروازکرد10:31"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "29-30",
       "id_control": null,
       "board_registration": "EP-MDC",
       "board_aircraft": "MD82",
       "first_seen": "2026-12-31T16:31:36+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T10:31:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد10:31"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "29-30"
+            ]
+          }
+        }
+      ]
+    },
+    "MEH4182": {
+      "flight_number": "MEH4182",
+      "airline": {
+        "en": "Mehr Airways",
+        "fa": "مهر ایر"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "flight_type": "international",
+      "scheduled": "2027-01-01T10:45:00",
+      "estimated": null,
+      "actual": "2027-01-01T11:08:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "پروازکرد11:08"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T19:01:57+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": [
+        {
+          "at": "2026-12-31T22:31:34+03:30",
+          "changes": {
+            "scheduled": [
+              "2027-01-01T10:45:00",
+              "2027-01-01T15:30:00"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "scheduled": [
+              "2027-01-01T15:30:00",
+              "2027-01-01T10:45:00"
+            ],
+            "actual": [
+              null,
+              "2027-01-01T11:08:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد11:08"
+              }
+            ]
+          }
+        }
+      ]
     },
     "PRS4431": {
       "flight_number": "PRS4431",
@@ -2364,25 +3989,59 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T10:45:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T10:42:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پروازکرد10:42"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "3",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T16:51:35+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T10:42:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد10:42"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "3"
+            ]
+          }
+        }
+      ]
     },
     "AFG702": {
       "flight_number": "AFG702",
@@ -2399,13 +4058,13 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Cancelled",
+        "fa": "باطل شد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "باطل شد"
       },
       "gate": null,
       "check_in_text": null,
@@ -2415,7 +4074,33 @@
       "first_seen": "2026-12-31T17:01:34+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Cancelled",
+                "fa": "باطل شد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "باطل شد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "ISP1819": {
       "flight_number": "ISP1819",
@@ -2430,25 +4115,59 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T11:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T11:05:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پروازکرد11:05"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "9-10",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T17:01:34+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T11:05:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد11:05"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "9-10"
+            ]
+          }
+        }
+      ]
     },
     "IRZ8246": {
       "flight_number": "IRZ8246",
@@ -2463,15 +4182,15 @@
       "flight_type": "international",
       "scheduled": "2027-01-01T11:25:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T11:30:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پروازکرد11:30"
       },
       "gate": null,
       "check_in_text": null,
@@ -2481,7 +4200,37 @@
       "first_seen": "2026-12-31T18:51:48+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T11:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد11:30"
+              }
+            ]
+          }
+        }
+      ]
     },
     "AFG704": {
       "flight_number": "AFG704",
@@ -2495,16 +4244,19 @@
       },
       "flight_type": "international",
       "scheduled": "2027-01-01T11:30:00",
-      "estimated": null,
+      "estimated": "2027-01-01T13:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Delayed",
+        "fa": "تاخیردارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Closed",
+        "fa": "پایان پذیرش مسافر"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تاخیردارد13:00 | پایان پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": null,
@@ -2514,7 +4266,44 @@
       "first_seen": "2026-12-31T17:31:55+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T13:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تاخیردارد13:00 | پایان پذیرش مسافر"
+              }
+            ]
+          }
+        }
+      ]
     },
     "TBZ5618": {
       "flight_number": "TBZ5618",
@@ -2529,25 +4318,59 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T12:10:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T12:39:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پروازکرد12:39"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "11-12",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T22:11:32+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T12:39:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد12:39"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "11-12"
+            ]
+          }
+        }
+      ]
     },
     "DZD9424": {
       "flight_number": "DZD9424",
@@ -2562,25 +4385,59 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T12:20:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T12:29:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پروازکرد12:29"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "3-4",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T18:21:35+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T12:29:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد12:29"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "3-4"
+            ]
+          }
+        }
+      ]
     },
     "AXV7750": {
       "flight_number": "AXV7750",
@@ -2595,25 +4452,59 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T12:30:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T12:34:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پروازکرد12:34"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "7-8",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T18:31:31+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T12:34:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد12:34"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "7-8"
+            ]
+          }
+        }
+      ]
     },
     "FPI7448": {
       "flight_number": "FPI7448",
@@ -2628,25 +4519,59 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T13:20:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T13:40:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پروازکرد13:40"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "23",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "A320",
       "first_seen": "2026-12-31T19:21:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T13:40:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد13:40"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "23"
+            ]
+          }
+        }
+      ]
     },
     "CPN027": {
       "flight_number": "CPN027",
@@ -2661,25 +4586,59 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T13:25:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T13:35:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پروازکرد13:35"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "5-6",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T19:31:35+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T13:35:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد13:35"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "5-6"
+            ]
+          }
+        }
+      ]
     },
     "TBN6213": {
       "flight_number": "TBN6213",
@@ -2727,15 +4686,15 @@
       "flight_type": "international",
       "scheduled": "2027-01-01T13:35:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T13:44:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پروازکرد13:44"
       },
       "gate": null,
       "check_in_text": null,
@@ -2745,7 +4704,37 @@
       "first_seen": "2026-12-31T19:41:35+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T13:44:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد13:44"
+              }
+            ]
+          }
+        }
+      ]
     },
     "SHI4323": {
       "flight_number": "SHI4323",
@@ -2761,24 +4750,58 @@
       "scheduled": "2027-01-01T13:55:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Closed",
+        "fa": "پایان پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "منتظر اعلام بعدی | پایان پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "9-10",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T20:01:35+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "منتظر اعلام بعدی | پایان پذیرش مسافر"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "9-10"
+            ]
+          }
+        }
+      ]
     },
     "AXV9218": {
       "flight_number": "AXV9218",
@@ -2793,15 +4816,15 @@
       "flight_type": "international",
       "scheduled": "2027-01-01T14:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T14:25:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پروازکرد14:25"
       },
       "gate": null,
       "check_in_text": null,
@@ -2811,7 +4834,37 @@
       "first_seen": "2026-12-31T20:01:35+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T14:25:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد14:25"
+              }
+            ]
+          }
+        }
+      ]
     },
     "ATS6101": {
       "flight_number": "ATS6101",
@@ -2827,24 +4880,58 @@
       "scheduled": "2027-01-01T14:15:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "در حال سوار شدن"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "19",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "MD83",
       "first_seen": "2026-12-31T20:21:42+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "19"
+            ]
+          }
+        }
+      ]
     },
     "INA6701": {
       "flight_number": "INA6701",
@@ -2859,25 +4946,59 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T14:15:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T14:13:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پروازکرد14:13"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "21",
       "id_control": null,
       "board_registration": "EP-AOA",
       "board_aircraft": "737",
       "first_seen": "2026-12-31T20:21:42+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T14:13:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد14:13"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "21"
+            ]
+          }
+        }
+      ]
     },
     "KIS7066": {
       "flight_number": "KIS7066",
@@ -2893,24 +5014,58 @@
       "scheduled": "2027-01-01T14:25:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "در حال سوار شدن"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "3-4",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T20:31:37+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "3-4"
+            ]
+          }
+        }
+      ]
     },
     "NSN4633": {
       "flight_number": "NSN4633",
@@ -2926,24 +5081,58 @@
       "scheduled": "2027-01-01T14:25:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "آماده پرواز"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "7-8",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T22:51:41+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "7-8"
+            ]
+          }
+        }
+      ]
     },
     "LMB2001": {
       "flight_number": "LMB2001",
@@ -2959,24 +5148,58 @@
       "scheduled": "2027-01-01T14:30:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "آماده پرواز"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "22",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "737-400",
       "first_seen": "2026-12-31T20:31:37+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "22"
+            ]
+          }
+        }
+      ]
     },
     "VRH6831": {
       "flight_number": "VRH6831",
@@ -2992,14 +5215,14 @@
       "scheduled": "2027-01-01T15:15:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Closed",
+        "fa": "پایان پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پایان پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": null,
@@ -3009,7 +5232,37 @@
       "first_seen": "2026-12-31T21:21:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر"
+              }
+            ]
+          }
+        }
+      ]
     },
     "IRC837": {
       "flight_number": "IRC837",
@@ -3025,24 +5278,58 @@
       "scheduled": "2027-01-01T15:20:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "5-6",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T21:21:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "5-6"
+            ]
+          }
+        }
+      ]
     },
     "DZD9435": {
       "flight_number": "DZD9435",
@@ -3058,63 +5345,54 @@
       "scheduled": "2027-01-01T15:30:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "1-2",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T21:31:30+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
-    },
-    "MEH4182": {
-      "flight_number": "MEH4182",
-      "airline": {
-        "en": "Mehr Airways",
-        "fa": "مهر ایر"
-      },
-      "airport": {
-        "en": "Najaf",
-        "fa": "نجف"
-      },
-      "flight_type": "international",
-      "scheduled": "2027-01-01T15:30:00",
-      "estimated": null,
-      "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
-      },
-      "remark": null,
-      "board_status": {
-        "en": null,
-        "fa": "طبق برنامه"
-      },
-      "gate": null,
-      "check_in_text": null,
-      "id_control": null,
-      "board_registration": null,
-      "board_aircraft": null,
-      "first_seen": "2026-12-31T19:01:57+03:30",
-      "last_seen": null,
-      "gone_at": null,
       "history": [
         {
-          "at": "2026-12-31T22:31:34+03:30",
+          "at": "2027-01-01T14:31:31+03:30",
           "changes": {
-            "scheduled": [
-              "2027-01-01T10:45:00",
-              "2027-01-01T15:30:00"
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "1-2"
             ]
           }
         }
@@ -3134,24 +5412,58 @@
       "scheduled": "2027-01-01T15:45:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "3-4",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "146-300",
       "first_seen": "2026-12-31T21:51:31+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "3-4"
+            ]
+          }
+        }
+      ]
     },
     "SHI4345": {
       "flight_number": "SHI4345",
@@ -3167,24 +5479,58 @@
       "scheduled": "2027-01-01T15:55:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "7-8",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T22:01:30+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "7-8"
+            ]
+          }
+        }
+      ]
     },
     "ISP1800": {
       "flight_number": "ISP1800",
@@ -3200,24 +5546,58 @@
       "scheduled": "2027-01-01T16:00:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "9-10",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T22:01:30+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "9-10"
+            ]
+          }
+        }
+      ]
     },
     "SHI7310": {
       "flight_number": "SHI7310",
@@ -3233,14 +5613,14 @@
       "scheduled": "2027-01-01T16:10:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": null,
@@ -3250,7 +5630,37 @@
       "first_seen": "2026-12-31T22:11:32+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
+            ]
+          }
+        }
+      ]
     },
     "IRB961": {
       "flight_number": "IRB961",
@@ -3408,14 +5818,24 @@
         "fa": "طبق برنامه"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "3-4",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2027-01-01T01:21:34+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "check_in_text": [
+              null,
+              "3-4"
+            ]
+          }
+        }
+      ]
     },
     "IRM1036": {
       "flight_number": "IRM1036",
@@ -3441,14 +5861,24 @@
         "fa": "طبق برنامه"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "7-10",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "747-400",
       "first_seen": "2027-01-01T01:21:34+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "check_in_text": [
+              null,
+              "7-10"
+            ]
+          }
+        }
+      ]
     },
     "CPN025": {
       "flight_number": "CPN025",
@@ -3474,14 +5904,24 @@
         "fa": "طبق برنامه"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "5-6",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2027-01-01T01:21:34+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "check_in_text": [
+              null,
+              "5-6"
+            ]
+          }
+        }
+      ]
     },
     "PYA2329": {
       "flight_number": "PYA2329",
@@ -3507,14 +5947,24 @@
         "fa": "طبق برنامه"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "2",
       "id_control": null,
       "board_registration": "EP-PUN",
       "board_aircraft": "EMB",
       "first_seen": "2027-01-01T03:01:32+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "check_in_text": [
+              null,
+              "2"
+            ]
+          }
+        }
+      ]
     },
     "SHI4311": {
       "flight_number": "SHI4311",
@@ -3540,14 +5990,24 @@
         "fa": "طبق برنامه"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "7-8",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2027-01-01T03:01:32+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "check_in_text": [
+              null,
+              "7-8"
+            ]
+          }
+        }
+      ]
     },
     "TBZ5630": {
       "flight_number": "TBZ5630",
@@ -3606,14 +6066,24 @@
         "fa": "طبق برنامه"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "9-10",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2027-01-01T03:01:32+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "check_in_text": [
+              null,
+              "9-10"
+            ]
+          }
+        }
+      ]
     },
     "TBN7267": {
       "flight_number": "TBN7267",
@@ -3627,16 +6097,16 @@
       },
       "flight_type": "international",
       "scheduled": "2027-01-01T20:30:00",
-      "estimated": null,
+      "estimated": "2027-01-01T23:55:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Delayed",
+        "fa": "تاخیردارد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تاخیردارد23:55"
       },
       "gate": null,
       "check_in_text": null,
@@ -3646,7 +6116,37 @@
       "first_seen": "2027-01-01T03:01:32+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:31:31+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T23:55:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تاخیردارد23:55"
+              }
+            ]
+          }
+        }
+      ]
     },
     "DZD9448": {
       "flight_number": "DZD9448",
@@ -3776,6 +6276,171 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2027-01-01T03:31:49+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "TBZ5620": {
+      "flight_number": "TBZ5620",
+      "airline": {
+        "en": "ATA Airlines",
+        "fa": "آتا"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T21:40:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "737",
+      "first_seen": "2027-01-01T14:31:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "IRZ171": {
+      "flight_number": "IRZ171",
+      "airline": {
+        "en": "Saha Airlines",
+        "fa": "ساها"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T22:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "Cancelled",
+        "fa": "باطل شد"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "باطل شد"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2027-01-01T14:31:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "KRU2634": {
+      "flight_number": "KRU2634",
+      "airline": {
+        "en": "Karun Airlines",
+        "fa": "کارون"
+      },
+      "airport": {
+        "en": "Ahvaz",
+        "fa": "اهواز"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T22:50:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "100",
+      "first_seen": "2027-01-01T14:31:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "QSM1253": {
+      "flight_number": "QSM1253",
+      "airline": {
+        "en": "Qeshm Air",
+        "fa": "قشم"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T23:15:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2027-01-01T14:31:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "KRU2639": {
+      "flight_number": "KRU2639",
+      "airline": {
+        "en": "Karun Airlines",
+        "fa": "کارون"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T23:50:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "737",
+      "first_seen": "2027-01-01T14:31:31+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
