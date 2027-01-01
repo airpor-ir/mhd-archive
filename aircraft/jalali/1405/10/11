@@ -1,0 +1,16 @@
+{
+  "arrivals": {},
+  "departures": {
+    "AXV9204": {
+      "flight_number": "AXV9204",
+      "registration": "EP-RBC",
+      "type": "B735",
+      "icao24": "734843",
+      "tracked_from": "2027-01-01T07:44:38+03:30",
+      "tracked_to": "2027-01-01T07:44:38+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    }
+  }
+}
