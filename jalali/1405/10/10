@@ -21198,8 +21198,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T05:42:11+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T03:01:32+03:30",
+      "gone_at": "2027-01-01T03:31:49+03:30",
       "history": [
         {
           "at": "2026-12-31T20:01:35+03:30",
