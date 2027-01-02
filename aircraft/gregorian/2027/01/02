@@ -1,0 +1,16 @@
+{
+  "arrivals": {},
+  "departures": {
+    "QSM1253": {
+      "flight_number": "QSM1253",
+      "registration": "EP-FQJ",
+      "type": null,
+      "icao24": "731a2a",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}

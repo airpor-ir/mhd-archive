@@ -369,10 +369,11 @@
       "registration": "EP-MDP",
       "type": "A310",
       "icao24": "733490",
-      "tracked_from": "2026-12-30T15:21:53+03:30",
+      "tracked_from": "2026-12-30T15:19:07+03:30",
       "tracked_to": "2026-12-30T16:08:11+03:30",
       "sources": [
-        "adsb.lol"
+        "adsb.lol",
+        "flightradar24"
       ]
     },
     "KRU2635": {
